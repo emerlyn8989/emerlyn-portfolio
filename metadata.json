@@ -1,0 +1,6 @@
+{
+  "name": "Emerlyn — PADI Scuba Diving Instructor",
+  "description": "Professional PADI Instructor offering safe, personalized and unforgettable diving experiences in Bali and beyond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

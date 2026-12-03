@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #042651;
+    color: #ffffff;
+  }
+}
+
+.font-script {
+  font-family: 'Caveat', cursive;
+}
